@@ -151,14 +151,22 @@ Alongside my platform engineering work, I take on **freelance consulting & end-t
 
 ### 🏛️ Featured Repositories & Live Projects
 
-| Repository | Focus & Primary Stack | Live / Repo | Scope & Engineering Highlights |
+| Repository | Focus & Primary Stack | Release / Link | Scope & Engineering Highlights |
 | :--- | :--- | :---: | :--- |
+| [**`agentic-rag-assistant`**](https://github.com/rudra-Mahajan/agentic-rag-assistant) | Python · FastAPI · Hybrid RAG | `v1.0.0` | Hybrid BM25 + TF-IDF dense retrieval microservice with overlapping document chunking, citation ranking, and atomic claim faithfulness verification. |
+| [**`prompt-engineering-studio`**](https://github.com/rudra-Mahajan/prompt-engineering-studio) | Python · Prompting · Security | `v1.0.0` | Structured CoT/ReAct prompt template studio with OWASP LLM01 injection guardrails, delimiter sanitization, and A/B JSON schema evaluation. |
+| [**`llm-eval-benchmark-kit`**](https://github.com/rudra-Mahajan/llm-eval-benchmark-kit) | Python · LLM Eval · Telemetry | `v1.0.0` | Extensible foundation model evaluation harness measuring accuracy, unbiased `Pass@k`, P50/P95 TTFT latency, and Markdown leaderboard exports. |
+| [**`mcp-data-connector`**](https://github.com/rudra-Mahajan/mcp-data-connector) | Python · Anthropic MCP · SQLite | `v1.0.0` | Model Context Protocol (MCP) JSON-RPC tool server exposing schema discovery and injection-guarded read-only SQL analytics to LLM agents. |
+| [**`enterprise-data-integration-etl`**](https://github.com/rudra-Mahajan/enterprise-data-integration-etl) | Python · Pydantic · CDC ETL | `v1.0.0` | Schema-validated ETL/ELT data integration engine with Change-Data-Capture (CDC) watermarks, idempotent upserts, and Dead-Letter Queue quarantine. |
+| [**`ai-data-analyst-copilot`**](https://github.com/rudra-Mahajan/ai-data-analyst-copilot) | Python · Pandas · NumPy · EDA | `v1.0.0` | Automated Data Analyst engine generating dataset health profiles, IQR outlier anomaly alerts, KPI aggregations, and executive Markdown reports. |
+| [**`customer-churn-ml-pipeline`**](https://github.com/rudra-Mahajan/customer-churn-ml-pipeline) | Python · Scikit-learn · FastAPI | `v1.0.0` | End-to-end machine learning churn prediction pipeline with `ColumnTransformer` preprocessing, ROC-AUC/F1 evaluation, and FastAPI `/predict` API. |
+| [**`ai-saas-knowledge-workspace`**](https://github.com/rudra-Mahajan/ai-saas-knowledge-workspace) | TypeScript · JS · Full-Stack AI | `v1.0.0` | Full-stack AI knowledge base and semantic workspace indexing engine with tag-weighted ranking and modular API-ready architecture. |
+| [**`realtime-etl-monitor-dashboard`**](https://github.com/rudra-Mahajan/realtime-etl-monitor-dashboard) | JavaScript · Node.js · Data Ops | `v1.0.0` | Real-time ETL & Data Integration observability monitor tracking pipeline SLA compliance rates, run latency, and dead-letter alerts. |
+| [**`ai-invoice-extractor-fullstack`**](https://github.com/rudra-Mahajan/ai-invoice-extractor-fullstack) | Python · FastAPI · Pydantic | `v1.0.0` | Full-stack structured invoice extraction service parsing raw financial documents into schema-validated JSON/ERP records. |
 | [**`Gharwale.com`**](https://github.com/rudra-Mahajan/Gharwale.com) | Full-Stack · Web Platform | [Live Demo](https://gharwale-com.vercel.app/) | End-to-end **Property Management System** web application engineered with responsive UI and streamlined property/listing workflows. |
 | [**`AcupressureHC-Website`**](https://github.com/rudra-Mahajan/AcupressureHC-Website) | Full-Stack · Healthcare Web | [Live Demo](https://acupressure-hc-website.vercel.app/) | **Hospital & Healthcare Management** platform designed for patient engagement, service discovery, and appointment workflows. |
 | [**`Rudraksh-Mahajan_Portfolio`**](https://github.com/rudra-Mahajan/Rudraksh-Mahajan_Portfolio) | Frontend · Portfolio · Vercel | [Live Site](https://rudraksh-mahajan-portfolio-4xnsk3kid-rudra-mahajan.vercel.app/) | Personal developer portfolio showcasing software engineering projects, technical stack, and contact channels. |
 | [**`IMDB-Clone-Website`**](https://github.com/rudra-Mahajan/IMDB-Clone-Website) | JavaScript · API Integration | [Repository](https://github.com/rudra-Mahajan/IMDB-Clone-Website) | Interactive movie discovery & ratings web application with dynamic API data fetching and responsive layout. |
-
-> 🚀 **Upcoming Open-Source Releases:** Actively publishing standalone repositories in **Agentic RAG Systems**, **Prompt Engineering & Evaluation Harnesses**, **Enterprise Data Integration Pipelines**, **Data Science EDA/Forecasting Kits**, and **AI-Powered Full-Stack SaaS Templates**.
 
 ---
 
