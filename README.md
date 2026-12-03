@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,30,35&height=220&section=header&text=Rudraksh%20Mahajan&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20%26%20LLM%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Data%20Science%20%26%20Integration&descFontSize=18&descAlignY=60" width="100%" alt="Rudraksh Mahajan Header" />
+  <img src="./assets/header-banner.svg" width="100%" alt="Rudraksh Mahajan Header" />
 </p>
 
 <!-- Dynamic Animated Typing SVG -->
@@ -190,5 +190,5 @@ Alongside my platform engineering work, I take on **freelance consulting & end-t
 
 <!-- Animated Waving Footer Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,30,35&height=120&section=footer" width="100%" alt="Rudraksh Mahajan Footer" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Rudraksh Mahajan Footer" />
 </p>
