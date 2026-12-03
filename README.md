@@ -6,7 +6,7 @@
 <!-- Dynamic Animated Typing SVG -->
 <p align="center">
   <a href="https://github.com/rudra-Mahajan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=780&lines=Ex-Platform+Developer+%40+Cognizant+Technology+Solutions+(2%2B+Yrs);AI%2FML+Models%2C+LLM+Engineering+%26+Prompt+Architecture;Enterprise+Data+Integration+Pipelines+%26+Data+Analytics;Full-Stack+Web+Apps+(React%2C+Next.js%2C+FastAPI%2C+Django%2C+MERN);Available+for+Freelance+%E2%80%94+Building+Production+AI+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=780&lines=Platform+Developer+%40+Cognizant+Technology+Solutions+(2%2B+Yrs);AI%2FML+Models%2C+LLM+Engineering+%26+Prompt+Architecture;Enterprise+Data+Integration+Pipelines+%26+Data+Analytics;Full-Stack+Web+Apps+(React%2C+Next.js%2C+FastAPI%2C+Django%2C+MERN);Available+for+Freelance+%E2%80%94+Building+Production+AI+Systems" alt="Typing SVG" />
   </a>
 </p>
 
@@ -39,11 +39,11 @@
 
 ### 🔭 About Me
 
-I am an **AI/ML Engineer, Data Specialist, and Full-Stack Developer** with **2+ years of industry experience** as a **Platform Developer at Cognizant Technology Solutions**, where I engineered production **AI models**, scalable **Data Integration pipelines**, and **Data Analytics** workflows.
+I am a **Platform Developer at Cognizant Technology Solutions** with **2+ years of hands-on experience** engineering production **AI models**, scalable **Data Integration pipelines**, and **Data Analytics** workflows.
 
-Now transitioning into **independent freelancing**, I partner with startups, founders, and businesses to take ideas from raw data and prototypes to reliable, production-grade software. My work bridges **Applied AI/ML & LLM Engineering**, **Prompt Engineering & Evaluation**, **Data Science & ETL Integration**, and **Full-Stack Web Development**—delivering end-to-end systems that are fast, measurable, and built to scale.
+Alongside my platform engineering work, I take on **freelance consulting & end-to-end product engineering** for startups, founders, and businesses—helping turn raw data and prototypes into reliable, production-grade software. My work bridges **Applied AI/ML & LLM Engineering**, **Prompt Engineering & Evaluation**, **Data Science & ETL Integration**, and **Full-Stack Web Development**—delivering systems that are fast, measurable, and built to scale.
 
-- 🏢 **Industry Background:** Former **Platform Developer @ Cognizant Technology Solutions** (2+ Years in AI Models, Data Integration & Analytics)
+- 🏢 **Current Role:** **Platform Developer @ Cognizant Technology Solutions** (2+ Years in AI Models, Data Integration & Analytics)
 - 🤖 **Primary Focus:** AI/ML Systems, LLM Agents & RAG Architectures, Prompt Engineering, Data Science & Full-Stack Engineering
 - 🚀 **Freelance Availability:** Open for end-to-end MVP builds, AI integrations, data pipelines, dashboards, and custom web applications
 - 📫 **Reach Out:** [dev.rudraamahajan@gmail.com](mailto:dev.rudraamahajan@gmail.com)
@@ -52,11 +52,11 @@ Now transitioning into **independent freelancing**, I partner with startups, fou
 
 ### 💼 Experience & Freelance Services
 
-#### 🏢 Cognizant Technology Solutions — Platform Developer *(2+ Years)*
-- **AI Model Engineering:** Built, fine-tuned, and integrated applied machine learning & AI models into enterprise platform workflows to automate decision-making and predictive tasks.
-- **Data Integration Models:** Designed and maintained robust ETL/ELT and multi-source data integration pipelines, ensuring clean schema mapping, high throughput, and reliable downstream consumption.
-- **Data Analysis & Insights:** Conducted exploratory data analysis (EDA), KPI modeling, data quality auditing, and executive reporting to translate complex datasets into actionable business decisions.
-- **Platform & API Development:** Developed modular backend services, RESTful integrations, and automated workflows across cloud and enterprise environments.
+#### 🏢 Cognizant Technology Solutions — Platform Developer *(2+ Years · Current)*
+- **AI Model Engineering:** Build, fine-tune, and integrate applied machine learning & AI models into enterprise platform workflows to automate decision-making and predictive tasks.
+- **Data Integration Models:** Design and maintain robust ETL/ELT and multi-source data integration pipelines, ensuring clean schema mapping, high throughput, and reliable downstream consumption.
+- **Data Analysis & Insights:** Conduct exploratory data analysis (EDA), KPI modeling, data quality auditing, and executive reporting to translate complex datasets into actionable business decisions.
+- **Platform & API Development:** Develop modular backend services, RESTful integrations, and automated workflows across cloud and enterprise environments.
 
 #### 🛠️ How I Help Freelance Clients
 | Service Area | What I Deliver |
